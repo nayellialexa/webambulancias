@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - Ambulancias Alexander</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🚑 AMBULANCIAS ALEXANDER</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html" class="active">Servicios</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero servicios-hero">
+    <h1>Nuestros Servicios</h1>
+    <p>Servicios de emergencia médica profesionales las 24 horas del día</p>
+  </section>
+
+  <section class="section">
+    <h2>Servicios</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-image">
+          <img src="imagenes/ambulancia1.png.webp" alt="Urgencias Médicas Básicas" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="card-image-placeholder" style="display: none;">
+            <span>🚑</span>
+          </div>
+        </div>
+        <h3>Urgencias Médicas Básicas</h3>
+        <p>Ambulancia de Urgencias Médicas, monitor, Paramédico y Operador.</p>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <img src="imagenes/ambulancia-avanzada.jpg" alt="Urgencias Médicas Avanzadas" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="card-image-placeholder" style="display: none;">
+            <span>⚡</span>
+          </div>
+        </div>
+        <h3>Urgencias Médicas Avanzadas</h3>
+        <p>Ambulancia de Urgencias Médicas Avanzadas, desfibrilador, DEA, monitor, Paramédico y Operador.</p>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <img src="imagenes/terapia-intensiva.jpg" alt="Terapia Intensiva" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="card-image-placeholder" style="display: none;">
+            <span>🏥</span>
+          </div>
+        </div>
+        <h3>Terapia Intensiva</h3>
+        <p>Ambulancia de Terapia Intensiva, desfibrilador, bomba de infusión, DEA, ventilador de traslado, monitor, Médico, Paramédico y Operador.</p>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <img src="imagenes/paramedico.jpg" alt="Paramédico" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="card-image-placeholder" style="display: none;">
+            <span>👨‍⚕️</span>
+          </div>
+        </div>
+        <h3>Paramédico</h3>
+        <p>Paramédico pie a tierra con botiquín de atención básico.</p>
+      </div>
+    </div>
+    <div class="condiciones">
+      <h3>Condiciones del Servicio</h3>
+      <ul>
+        <li>El costo del servicio aplica solo dentro de la Ciudad de México.</li>
+        <li>El costo del servicio incluye 30 minutos de tiempo de espera en destino, cualquier excedente se cobrará a la tarifa normal vigente por cada treinta minutos.</li>
+        <li>El TEA de la unidad (Tiempo estimado de arribo) se establece según las condiciones de tráfico prevalecientes al momento de la solicitud.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section contacto-rapido">
+    <h2>¿Necesitas Nuestros Servicios?</h2>
+    <p>Contáctanos las 24 horas del día, los 7 días de la semana</p>
+    <a href="tel:+525620368731" class="btn-llamar" id="btnLlamar">
+      <span class="icono-llamar">📞</span>
+      <span class="texto-llamar">Llamar ahora</span>
+      <span class="numero-llamar">56 2036 8731</span>
+    </a>
+    <p style="margin-top: 20px;"><a href="index.html#contacto" style="color: #004aad; text-decoration: underline;">O completa nuestro formulario de contacto</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Ambulancias Alexander | Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Botón de WhatsApp -->
+  <a href="#" class="whatsapp" data-phone="525620368731" data-text="Hola, necesito información sobre ambulancias y translados." aria-label="Contáctanos por WhatsApp" title="Contáctanos por WhatsApp" rel="noopener" target="_blank">
+    <!-- Icono SVG minimalista de WhatsApp (vector, accesible) -->
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path fill="#FFFFFF" d="M20.52 3.48A11.8 11.8 0 0 0 12 0C5.373 0 .091 4.848.01 11.424a11.65 11.65 0 0 0 2.92 7.03L0 24l5.76-1.52A11.82 11.82 0 0 0 12 24c6.627 0 11.999-4.848 12-11.424 0-1.989-.508-3.877-1.48-5.096z" opacity="0.12"/>
+      <path fill="#25D366" d="M20.52 3.48A11.8 11.8 0 0 0 12 0C5.373 0 .091 4.848.01 11.424c0 2.008.496 3.98 1.44 5.72L2 23l5.88-1.56A11.82 11.82 0 0 0 12 24c6.627 0 11.999-4.848 12-11.424 0-1.989-.508-3.877-1.48-5.096z"/>
+      <path fill="#fff" d="M17.472 14.382c-.294-.147-1.737-.858-2.005-.955-.268-.098-.463-.147-.66.147-.195.294-.755.955-.926 1.15-.17.196-.34.22-.635.074-.294-.147-1.238-.455-2.357-1.455-.873-.78-1.462-1.743-1.636-2.037-.17-.294-.018-.453.13-.6.134-.133.294-.347.44-.52.147-.174.195-.293.293-.49.098-.196.05-.37-.025-.52-.074-.147-.66-1.592-.905-2.18-.238-.57-.48-.49-.66-.5l-.565-.01c-.196 0-.51.073-.777.347-.268.274-1.02.998-1.02 2.43 0 1.432 1.045 2.814 1.19 3.008.147.196 2.06 3.14 4.99 4.396 2.93 1.256 3.34 1.164 3.86 1.09.517-.074 1.737-.708 1.98-1.392.245-.685.245-1.272.17-1.392-.074-.12-.268-.196-.562-.343z"/>
+    </svg>
+  </a>
+</body>
+</html>
+
